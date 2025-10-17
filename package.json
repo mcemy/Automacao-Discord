@@ -1,0 +1,43 @@
+{
+  "name": "automacao-discord-ouvidoria",
+  "version": "1.0.0",
+  "description": "Automação para Discord integrada com Google Sheets para notificações de Ouvidoria",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "nodemon main.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy": "clasp push",
+    "pull": "clasp pull",
+    "login": "clasp login",
+    "setup": "clasp create --type standalone --title \"Automação Discord Ouvidoria\""
+  },
+  "keywords": [
+    "discord",
+    "automation",
+    "google-sheets",
+    "webhook",
+    "ouvidoria",
+    "notifications"
+  ],
+  "author": "Emile",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.4.2",
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/seu-usuario/automacao-discord-ouvidoria.git"
+  },
+  "bugs": {
+    "url": "https://github.com/seu-usuario/automacao-discord-ouvidoria/issues"
+  },
+  "homepage": "https://github.com/seu-usuario/automacao-discord-ouvidoria#readme"
+}
